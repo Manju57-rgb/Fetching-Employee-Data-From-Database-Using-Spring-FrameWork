@@ -65,6 +65,7 @@ public class Employee {
 
 	public void setDeptid(int deptid) {
 		this.deptid = deptid;
+		this.id=id;
 	}
 	
 
